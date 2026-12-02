@@ -1,0 +1,23 @@
+P1 player test
+result: 20 passed, 0 failed
+
+[PASS] 测试音频存在
+[PASS] 测试视频存在
+[PASS] 内置播放启动
+[PASS] 播放器窗口出现
+[PASS] 播放器在播放
+[PASS] 系统其它会话已静音
+[PASS] 屏保抑制已生效
+[PASS] 初始音量淡入中
+[PASS] 播放列表位置 1/2
+[PASS] 按任务全屏启动
+[PASS] 淡入后达到 30%
+[PASS] 自动切到第二个文件
+[PASS] 视频窗口仍可见
+[PASS] 循环按钮可控
+[PASS] 任务全屏保持
+[PASS] 全屏按钮可退出
+[PASS] 播放结束释放播放器
+[PASS] 播放完成通知
+[PASS] 系统静音已恢复
+[PASS] 屏保抑制已释放

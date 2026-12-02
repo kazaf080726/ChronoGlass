@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/
+logs/
+dist/
+build/
+deployment/
+*.dist/
+*.egg-info/
+.pytest_cache/
+packaging/update_assets/
+packaging/update_e2e/
+packaging/nuitka_build.log

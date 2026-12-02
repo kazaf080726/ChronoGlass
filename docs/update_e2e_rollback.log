@@ -1,0 +1,38 @@
+ChronoGlass update e2e rollback
+install: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install
+feed: http://127.0.0.1:61857/releases/latest
+result: {'status': 'failed', 'from': '0.4.0', 'to': '0.4.1', 'time': '23:01:22.34', 'message': 'new version did not start'}
+titles: ['ChronoGlass · 时序播放器']
+
+--- log tail ---
+2026-11-09 23:00:36 | INFO     | chronoglass.main | Starting ChronoGlass 0.4.0
+2026-11-09 23:00:36 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-09 23:00:36 | INFO     | chronoglass.main | Log file: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\logs\chronoglass.log; autostart_mode=False
+2026-11-09 23:00:36 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator.update-e2e-rollback-chronoglass_update_rollback_nogdgw9c
+2026-11-09 23:00:38 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\chronoglass_update_rollback_nogdgw9c\\install\\ChronoGlass.exe' sys.executable='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH3DDF~1\\install\\python.exe' main_file='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH3DDF~1\\install\\main.py' -> C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\ChronoGlass.exe
+2026-11-09 23:00:38 | INFO     | chronoglass.ui.main_window | Global hotkeys disabled by config
+2026-11-09 23:00:38 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-09 23:00:38 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=0 paused=False autostart=False delay=0s tray=True playback=True hotkeys=False
+2026-11-09 23:00:38 | INFO     | chronoglass.main | Main window shown
+2026-11-09 23:00:38 | INFO     | chronoglass.main | UPDATE TEST: armed
+2026-11-09 23:00:39 | INFO     | chronoglass.main | UPDATE TEST: downloading 0.4.1 ChronoGlass-0.4.1-win64.zip
+2026-11-09 23:00:40 | INFO     | chronoglass.core.updater | Update downloaded and verified: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\updates\downloads\ChronoGlass-0.4.1-win64.zip sha256=2ec8a3df0528e5071b9216cf82f29fc518c10ef55cbfef00c9d895b5502a6b81
+2026-11-09 23:00:40 | INFO     | chronoglass.main | UPDATE TEST: downloaded sha256=2ec8a3df0528e5071b9216cf82f29fc518c10ef55cbfef00c9d895b5502a6b81 size=123021792
+2026-11-09 23:00:40 | INFO     | chronoglass.core.updater | Update staged at C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\updates\staging-0.4.1
+2026-11-09 23:00:40 | INFO     | chronoglass.main | UPDATE TEST: staged C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\updates\staging-0.4.1
+2026-11-09 23:00:40 | INFO     | chronoglass.core.updater | Updater prepared: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\updates\apply_update.cmd
+2026-11-09 23:00:40 | INFO     | chronoglass.main | UPDATE TEST: helper C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\updates\apply_update.cmd
+2026-11-09 23:00:40 | INFO     | chronoglass.core.updater | Update helper launched: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\updates\apply_update.cmd
+2026-11-09 23:00:40 | INFO     | chronoglass.core.scheduler | Scheduler stopped
+2026-11-09 23:00:40 | INFO     | chronoglass.core.config_store | Config saved (window close), tasks=0, paused=False
+2026-11-09 23:00:40 | INFO     | chronoglass.main | ChronoGlass exited with code 0
+2026-11-09 23:01:23 | INFO     | chronoglass.main | Starting ChronoGlass 0.4.0
+2026-11-09 23:01:23 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-09 23:01:23 | INFO     | chronoglass.main | Log file: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\logs\chronoglass.log; autostart_mode=False
+2026-11-09 23:01:23 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator.update-e2e-rollback-chronoglass_update_rollback_nogdgw9c
+2026-11-09 23:01:24 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='C:\\Users\\Administrator\\AppData\\Local\\Temp\\chronoglass_update_rollback_nogdgw9c\\install\\ChronoGlass.exe' sys.executable='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH3DDF~1\\install\\python.exe' main_file='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH3DDF~1\\install\\main.py' -> C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_rollback_nogdgw9c\install\ChronoGlass.exe
+2026-11-09 23:01:24 | INFO     | chronoglass.ui.main_window | Global hotkeys disabled by config
+2026-11-09 23:01:24 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-09 23:01:24 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=0 paused=False autostart=False delay=0s tray=True playback=True hotkeys=False
+2026-11-09 23:01:24 | INFO     | chronoglass.main | Main window shown
+2026-11-09 23:01:24 | ERROR    | chronoglass.main | Update rolled back: {'status': 'failed', 'from': '0.4.0', 'to': '0.4.1', 'time': '23:01:22.34', 'message': 'new version did not start'}

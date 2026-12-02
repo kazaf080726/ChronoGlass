@@ -1,0 +1,39 @@
+ChronoGlass update e2e success
+install: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install
+feed: http://127.0.0.1:63901/releases/latest
+result: {'status': 'success', 'from': '0.4.0', 'to': '0.4.1', 'time': '23:00:31.92'}
+titles: ['ChronoGlass · 时序播放器']
+
+--- log tail ---
+2026-11-09 23:00:15 | INFO     | chronoglass.main | Starting ChronoGlass 0.4.0
+2026-11-09 23:00:15 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-09 23:00:15 | INFO     | chronoglass.main | Log file: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\logs\chronoglass.log; autostart_mode=False
+2026-11-09 23:00:17 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator.update-e2e-success-chronoglass_update_success_3x41z5bg
+2026-11-09 23:00:19 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\chronoglass_update_success_3x41z5bg\\install\\ChronoGlass.exe' sys.executable='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH9347~1\\install\\python.exe' main_file='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH9347~1\\install\\main.py' -> C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\ChronoGlass.exe
+2026-11-09 23:00:19 | INFO     | chronoglass.ui.main_window | Global hotkeys disabled by config
+2026-11-09 23:00:19 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-09 23:00:19 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=0 paused=False autostart=False delay=0s tray=True playback=True hotkeys=False
+2026-11-09 23:00:19 | INFO     | chronoglass.main | Main window shown
+2026-11-09 23:00:19 | INFO     | chronoglass.main | UPDATE TEST: armed
+2026-11-09 23:00:21 | INFO     | chronoglass.main | UPDATE TEST: downloading 0.4.1 ChronoGlass-0.4.1-win64.zip
+2026-11-09 23:00:21 | INFO     | chronoglass.core.updater | Update downloaded and verified: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\updates\downloads\ChronoGlass-0.4.1-win64.zip sha256=180891454a2b336262e7c2fd0e467b8e3c45dace52efa5c65a6b80c618960ea1
+2026-11-09 23:00:21 | INFO     | chronoglass.main | UPDATE TEST: downloaded sha256=180891454a2b336262e7c2fd0e467b8e3c45dace52efa5c65a6b80c618960ea1 size=142861792
+2026-11-09 23:00:22 | INFO     | chronoglass.core.updater | Update staged at C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\updates\staging-0.4.1
+2026-11-09 23:00:22 | INFO     | chronoglass.main | UPDATE TEST: staged C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\updates\staging-0.4.1
+2026-11-09 23:00:22 | INFO     | chronoglass.core.updater | Updater prepared: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\updates\apply_update.cmd
+2026-11-09 23:00:22 | INFO     | chronoglass.main | UPDATE TEST: helper C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\updates\apply_update.cmd
+2026-11-09 23:00:22 | INFO     | chronoglass.core.updater | Update helper launched: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\updates\apply_update.cmd
+2026-11-09 23:00:22 | INFO     | chronoglass.core.scheduler | Scheduler stopped
+2026-11-09 23:00:22 | INFO     | chronoglass.core.config_store | Config saved (window close), tasks=0, paused=False
+2026-11-09 23:00:22 | INFO     | chronoglass.main | ChronoGlass exited with code 0
+2026-11-09 23:00:28 | INFO     | chronoglass.main | Starting ChronoGlass 0.4.1
+2026-11-09 23:00:28 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-09 23:00:28 | INFO     | chronoglass.main | Log file: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\logs\chronoglass.log; autostart_mode=False
+2026-11-09 23:00:29 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator.update-e2e-success-chronoglass_update_success_3x41z5bg
+2026-11-09 23:00:31 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='C:\\Users\\Administrator\\AppData\\Local\\Temp\\chronoglass_update_success_3x41z5bg\\install\\ChronoGlass.exe' sys.executable='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH9347~1\\install\\python.exe' main_file='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH9347~1\\install\\main.py' -> C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\ChronoGlass.exe
+2026-11-09 23:00:31 | INFO     | chronoglass.ui.main_window | Global hotkeys disabled by config
+2026-11-09 23:00:31 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-09 23:00:31 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=0 paused=False autostart=False delay=0s tray=True playback=True hotkeys=False
+2026-11-09 23:00:31 | INFO     | chronoglass.main | Main window shown
+2026-11-09 23:00:31 | INFO     | chronoglass.core.updater | Update startup marker written: C:\Users\Administrator\AppData\Local\Temp\chronoglass_update_success_3x41z5bg\install\updates\startup_ok.json
+2026-11-09 23:00:31 | INFO     | chronoglass.main | Updated startup confirmed: from=0.4.0 to=0.4.1

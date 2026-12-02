@@ -1,0 +1,37 @@
+ChronoGlass P0-A smoke test
+timestamp: 2026-11-09T18:26:13
+result: 33 passed, 0 failed
+
+[PASS] 主窗口创建
+[PASS] 初始 4 个任务
+[PASS] 初始 4 张任务卡
+[PASS] 筛选已暂停显示 1 个
+[PASS] 筛选已启用显示 3 个
+[PASS] 全部暂停状态
+[PASS] 暂停后环状态
+[PASS] 恢复调度状态
+[PASS] 编辑器打开
+[PASS] 拖放文件到文件区
+[PASS] 空名称被拦截
+[PASS] 空名称时编辑器未关闭
+[PASS] 保存后任务数 +1
+[PASS] 保存字段正确
+[PASS] 保存提前量正确
+[PASS] 保存星期正确
+[PASS] 保存文件路径正确
+[PASS] 编辑弹窗打开
+[PASS] 编辑替换不增加数量
+[PASS] 编辑名称已更新
+[PASS] 删除需要二次确认
+[PASS] 删除后回到 4 个任务
+[PASS] 主题切换生效
+[PASS] 高性能模式开启
+[PASS] 高性能模式关闭
+[PASS] 玻璃 Toast 可见
+[PASS] Toast 淡入完全
+[PASS] Toast 可淡出
+[PASS] 第二次 Toast 可见
+[PASS] 第二次 Toast 不透明
+[PASS] 窄窗口侧栏折叠
+[PASS] 窄窗口隐藏右栏
+[PASS] 恢复宽窗口布局

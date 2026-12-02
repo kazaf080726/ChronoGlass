@@ -1,0 +1,11 @@
+ChronoGlass update helper rollback test
+result: 8 passed
+helper_exit: 1
+last_result: {'status': 'failed', 'from': '0.3.0', 'to': '0.3.1', 'time': '周一 2026/11/09 22:04:50.42', 'message': 'new version did not start'}
+updater_log:
+[周一 2026/11/09 22:04:44.80] updater start old=0.3.0 new=0.3.1
+[周一 2026/11/09 22:04:44.94] old process exited
+[周一 2026/11/09 22:04:45.02] backup done
+[周一 2026/11/09 22:04:45.03] copy done
+[周一 2026/11/09 22:04:45.05] new exe started
+[周一 2026/11/09 22:04:50.25] rolling back

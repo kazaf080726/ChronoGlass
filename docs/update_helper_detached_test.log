@@ -1,0 +1,10 @@
+ChronoGlass detached helper test
+result: 6 passed
+last_result: {'status': 'success', 'from': '0.4.0', 'to': '0.4.1', 'time': '22:47:22.12'}
+updater_log:
+[��һ 2026/11/09 22:47:14.73] updater start old=0.4.0 new=0.4.1
+[��һ 2026/11/09 22:47:15.86] old process exited
+[��һ 2026/11/09 22:47:16.38] backup done
+[��һ 2026/11/09 22:47:16.87] copy done
+[��һ 2026/11/09 22:47:16.88] new exe started
+[��һ 2026/11/09 22:47:22.12] update success

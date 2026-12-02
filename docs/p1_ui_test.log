@@ -1,0 +1,24 @@
+P1 UI test
+result: 21 passed, 0 failed
+
+[PASS] P1 编辑器打开
+[PASS] P1 任务保存
+[PASS] 播放列表持久化
+[PASS] 内置播放方式
+[PASS] 音量/淡入持久化
+[PASS] 间隔/优先级持久化
+[PASS] 循环/静音/屏保持久化
+[PASS] 卡片显示播放列表
+[PASS] 配置 schema 3
+[PASS] 重启后播放列表
+[PASS] P1 编辑器回填
+[PASS] 回填内置播放
+[PASS] 回填音量
+[PASS] 回填播放列表
+[PASS] 内置播放器选项启用
+[PASS] 非媒体拒绝内置
+[PASS] 冲突模式已保存
+[PASS] 冲突菜单优先项勾选
+[PASS] 冲突模式恢复排队
+[PASS] 全局热键已注册
+[PASS] 热键备用组合提示

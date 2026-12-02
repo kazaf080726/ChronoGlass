@@ -1,0 +1,53 @@
+ChronoGlass real GitHub Releases E2E
+repo: kazaf080726/ChronoGlass
+install: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install
+result: {'status': 'success', 'from': '0.4.1', 'to': '0.4.2', 'time': ' 2:13:23.93'}
+window_titles: ['ChronoGlass · 时序播放器']
+passed: 11 failed: 0
+
+[PASS] 更新器结果存在
+[PASS] 更新结果 success
+[PASS] 更新后有进程
+[PASS] 更新后有窗口
+[PASS] 已到 0.4.2
+[PASS] startup marker
+[PASS] data 保留
+[PASS] logs 保留
+[PASS] 配置保留更新源
+[PASS] 备份存在
+[PASS] exe 已更新
+
+
+--- log tail ---
+2026-11-10 02:12:49 | INFO     | chronoglass.main | Starting ChronoGlass 0.4.1
+2026-11-10 02:12:49 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-10 02:12:49 | INFO     | chronoglass.main | Log file: C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\logs\chronoglass.log; autostart_mode=False
+2026-11-10 02:12:55 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator.github-e2e-chronoglass_github_update_5lsdyspo
+2026-11-10 02:13:03 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\chronoglass_github_update_5lsdyspo\\install\\ChronoGlass.exe' sys.executable='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH65FA~1\\install\\python.exe' main_file='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH65FA~1\\install\\main.py' -> C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\ChronoGlass.exe
+2026-11-10 02:13:03 | INFO     | chronoglass.ui.main_window | Global hotkeys disabled by config
+2026-11-10 02:13:03 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-10 02:13:03 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=0 paused=False autostart=False delay=0s tray=True playback=True hotkeys=False
+2026-11-10 02:13:03 | INFO     | chronoglass.main | Main window shown
+2026-11-10 02:13:03 | INFO     | chronoglass.main | UPDATE TEST: armed
+2026-11-10 02:13:05 | INFO     | chronoglass.main | UPDATE TEST: downloading 0.4.2 ChronoGlass-0.4.2-win64.zip
+2026-11-10 02:13:10 | INFO     | chronoglass.core.updater | Update downloaded and verified: C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\updates\downloads\ChronoGlass-0.4.2-win64.zip sha256=72c9707fe84e0d8fc05d8917e7a580afa480405cb417930eaa361074b5a63956
+2026-11-10 02:13:10 | INFO     | chronoglass.main | UPDATE TEST: downloaded sha256=72c9707fe84e0d8fc05d8917e7a580afa480405cb417930eaa361074b5a63956 size=56297464
+2026-11-10 02:13:11 | INFO     | chronoglass.core.updater | Update staged at C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\updates\staging-0.4.2
+2026-11-10 02:13:11 | INFO     | chronoglass.main | UPDATE TEST: staged C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\updates\staging-0.4.2
+2026-11-10 02:13:11 | INFO     | chronoglass.core.updater | Updater prepared: C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\updates\apply_update.cmd
+2026-11-10 02:13:11 | INFO     | chronoglass.main | UPDATE TEST: helper C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\updates\apply_update.cmd
+2026-11-10 02:13:11 | INFO     | chronoglass.core.updater | Update helper launched: C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\updates\apply_update.cmd
+2026-11-10 02:13:11 | INFO     | chronoglass.core.scheduler | Scheduler stopped
+2026-11-10 02:13:11 | INFO     | chronoglass.core.config_store | Config saved (window close), tasks=0, paused=False
+2026-11-10 02:13:11 | INFO     | chronoglass.main | ChronoGlass exited with code 0
+2026-11-10 02:13:19 | INFO     | chronoglass.main | Starting ChronoGlass 0.4.2
+2026-11-10 02:13:19 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-10 02:13:19 | INFO     | chronoglass.main | Log file: C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\logs\chronoglass.log; autostart_mode=False
+2026-11-10 02:13:19 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator.github-e2e-chronoglass_github_update_5lsdyspo
+2026-11-10 02:13:21 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='C:\\Users\\Administrator\\AppData\\Local\\Temp\\chronoglass_github_update_5lsdyspo\\install\\ChronoGlass.exe' sys.executable='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH65FA~1\\install\\python.exe' main_file='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CH65FA~1\\install\\main.py' -> C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\ChronoGlass.exe
+2026-11-10 02:13:21 | INFO     | chronoglass.ui.main_window | Global hotkeys disabled by config
+2026-11-10 02:13:21 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-10 02:13:21 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=0 paused=False autostart=False delay=0s tray=True playback=True hotkeys=False
+2026-11-10 02:13:21 | INFO     | chronoglass.main | Main window shown
+2026-11-10 02:13:21 | INFO     | chronoglass.core.updater | Update startup marker written: C:\Users\Administrator\AppData\Local\Temp\chronoglass_github_update_5lsdyspo\install\updates\startup_ok.json
+2026-11-10 02:13:21 | INFO     | chronoglass.main | Updated startup confirmed: from=0.4.1 to=0.4.2

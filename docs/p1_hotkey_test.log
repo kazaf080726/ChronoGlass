@@ -1,0 +1,9 @@
+P1 hotkey test
+result: 5 passed, 0 failed
+pause=Ctrl+Alt+Shift+P resume=Ctrl+Alt+R fallback=True
+
+[PASS] 热键管理器存在
+[PASS] 暂停/恢复热键均已注册
+[PASS] 热键标签可用
+[PASS] WM_HOTKEY 暂停生效
+[PASS] WM_HOTKEY 恢复生效

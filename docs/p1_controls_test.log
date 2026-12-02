@@ -1,0 +1,12 @@
+P1 controls test
+result: 9 passed, 0 failed
+
+[PASS] 循环任务启动
+[PASS] 循环中播放器仍存在
+[PASS] 循环未误判完成
+[PASS] 循环开关为开
+[PASS] 循环中仍在播放
+[PASS] 用户关闭后释放
+[PASS] 用户关闭恢复静音
+[PASS] 用户关闭释放屏保
+[PASS] 用户关闭不误报完成

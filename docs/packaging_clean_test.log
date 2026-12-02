@@ -1,0 +1,48 @@
+ChronoGlass packaged clean-directory test
+timestamp: 2026-11-09T21:34:22
+dist: D:\Users\Administrator\Documents\DeepSeek Workspace\ChronoGlass\build\ChronoGlass.dist
+clean_dir: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_package_clean_8anj785q
+exe: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_package_clean_8anj785q\ChronoGlass.exe
+app_process_alive: True
+window_visible: True
+window_titles: ['ChronoGlass · 时序播放器']
+no_python_descendant: True
+data_next_to_exe: True
+log_next_to_exe: True
+builtin_started: True
+track1: True
+track2: True
+finished: True
+audio_mute_restored: True
+screensaver_released: True
+completion_notify: True
+process_alive_after_playback: True
+
+--- app log tail ---
+2026-11-09 21:34:00 | INFO     | chronoglass.main | Starting ChronoGlass 0.3.0
+2026-11-09 21:34:00 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-09 21:34:00 | INFO     | chronoglass.main | Log file: C:\Users\Administrator\AppData\Local\Temp\chronoglass_package_clean_8anj785q\logs\chronoglass.log; autostart_mode=False
+2026-11-09 21:34:00 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator.package-clean-chronoglass_package_clean_8anj785q
+2026-11-09 21:34:02 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\chronoglass_package_clean_8anj785q\\ChronoGlass.exe' sys.executable='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CHEEFD~1\\python.exe' main_file='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\CHEEFD~1\\main.py' -> C:\Users\Administrator\AppData\Local\Temp\chronoglass_package_clean_8anj785q\ChronoGlass.exe
+2026-11-09 21:34:02 | INFO     | chronoglass.ui.main_window | Global hotkeys disabled by config
+2026-11-09 21:34:02 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-09 21:34:02 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=1 paused=False autostart=False delay=0s tray=True playback=True hotkeys=False
+2026-11-09 21:34:02 | INFO     | chronoglass.main | Main window shown
+2026-11-09 21:34:07 | INFO     | chronoglass.core.audio_control | Muted other audio sessions: 0 (captured 2)
+2026-11-09 21:34:07 | INFO     | chronoglass.playback_service | System mute before playback: 已静音 0 个其它音频会话
+2026-11-09 21:34:07 | INFO     | chronoglass.core.execution_state | Screensaver/sleep inhibited during playback
+2026-11-09 21:34:07 | INFO     | chronoglass.playback_service | BUILTIN TRACK index=1/2 path='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\chronoglass_package_clean_8anj785q\\test-audio.wav' kind=audio
+2026-11-09 21:34:07 | INFO     | chronoglass.playback_service | BUILTIN TASK START id=a37d84102f name='打包版干净目录验收' files=2 screen='BenQ G2020HD' fullscreen=False
+2026-11-09 21:34:07 | INFO     | chronoglass.ui.main_window | Playback started: id=a37d84102f name='打包版干净目录验收'
+2026-11-09 21:34:07 | INFO     | chronoglass.core.scheduler | TASK id=a37d84102f name='打包版干净目录验收' scheduled=2026-11-09T21:34:07 trigger=2026-11-09T21:34:07 actual=2026-11-09T21:34:07 result=playing error='内置播放器已开始播放'
+2026-11-09 21:34:10 | INFO     | chronoglass.playback_service | BUILTIN TRACK index=2/2 path='C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\chronoglass_package_clean_8anj785q\\test-video.mp4' kind=video
+2026-11-09 21:34:14 | INFO     | chronoglass.core.audio_control | Restored audio sessions: 2 / 2
+2026-11-09 21:34:14 | INFO     | chronoglass.core.execution_state | Screensaver/sleep inhibition released
+2026-11-09 21:34:14 | INFO     | chronoglass.playback_service | PLAYBACK NOTIFY [success] 播放完成 | 打包版干净目录验收 · 2 个文件
+播放结束
+2026-11-09 21:34:14 | INFO     | chronoglass.ui.main_window | NOTIFY [success] 播放完成 | 打包版干净目录验收 · 2 个文件
+播放结束
+2026-11-09 21:34:14 | INFO     | chronoglass.core.notifications | NOTIFY [success] 播放完成 | 打包版干净目录验收 · 2 个文件
+播放结束
+2026-11-09 21:34:14 | INFO     | chronoglass.playback_service | PLAYBACK FINISH task=a37d84102f name='打包版干净目录验收' completed=True message='播放结束'
+2026-11-09 21:34:14 | INFO     | chronoglass.ui.main_window | Playback finished: id=a37d84102f completed=True

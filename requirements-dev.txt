@@ -1,0 +1,9 @@
+-r requirements.txt
+Pillow==13.0.0
+pytest==9.2.0
+pytest-qt==4.5.0
+imageio-ffmpeg==0.8.1
+# Packaging: pyside6-deploy ships with PySide6 6.12.0
+nuitka==4.1.1
+ordered-set==4.1.0
+zstandard==0.25.0

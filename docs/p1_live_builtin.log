@@ -1,0 +1,37 @@
+ChronoGlass P1 live built-in playback
+timestamp: 2026-11-09T20:25:12
+task_time: 20:25:04
+scheduler_started: True
+builtin_started: True
+track1: True
+track2: True
+finished: True
+completed: True
+alive: True
+
+--- app log tail ---
+2026-11-09 20:24:58 | INFO     | chronoglass.main | Starting ChronoGlass 0.2.0
+2026-11-09 20:24:58 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-09 20:24:58 | INFO     | chronoglass.main | Log file: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_p1_live_dk42q65k\logs\chronoglass.log; autostart_mode=False
+2026-11-09 20:24:58 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator.test-chronoglass_p1_live_dk42q65k
+2026-11-09 20:24:59 | WARNING  | chronoglass.core.hotkeys | Ctrl+Alt+P occupied; registered Ctrl+Alt+Shift+P instead
+2026-11-09 20:24:59 | INFO     | chronoglass.core.hotkeys | Registered global hotkey Ctrl+Alt+R
+2026-11-09 20:24:59 | INFO     | chronoglass.ui.main_window | Global hotkeys ready: Ctrl+Alt+Shift+P 暂停，Ctrl+Alt+R 恢复（Ctrl+Alt+P 被其它程序占用，已自动使用备用组合）
+2026-11-09 20:24:59 | INFO     | chronoglass.ui.main_window | NOTIFY [warning] 全局热键使用备用组合 | Ctrl+Alt+Shift+P 暂停，Ctrl+Alt+R 恢复（Ctrl+Alt+P 被其它程序占用，已自动使用备用组合）
+2026-11-09 20:24:59 | INFO     | chronoglass.core.notifications | NOTIFY [warning] 全局热键使用备用组合 | Ctrl+Alt+Shift+P 暂停，Ctrl+Alt+R 恢复（Ctrl+Alt+P 被其它程序占用，已自动使用备用组合）
+2026-11-09 20:24:59 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-09 20:24:59 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=1 paused=False autostart=False delay=0s tray=True playback=True hotkeys=True
+2026-11-09 20:24:59 | INFO     | chronoglass.main | Main window shown
+2026-11-09 20:25:04 | INFO     | chronoglass.playback_service | BUILTIN TRACK index=1/2 path='D:\\Users\\Administrator\\Documents\\DeepSeek Workspace\\ChronoGlass\\acceptance\\P0-B 测试音频.wav' kind=audio
+2026-11-09 20:25:04 | INFO     | chronoglass.playback_service | BUILTIN TASK START id=71dd0e4e0a name='P1 实机内置播放' files=2 screen='BenQ G2020HD' fullscreen=False
+2026-11-09 20:25:04 | INFO     | chronoglass.ui.main_window | Playback started: id=71dd0e4e0a name='P1 实机内置播放'
+2026-11-09 20:25:04 | INFO     | chronoglass.core.scheduler | TASK id=71dd0e4e0a name='P1 实机内置播放' scheduled=2026-11-09T20:25:04 trigger=2026-11-09T20:25:04 actual=2026-11-09T20:25:04 result=playing error='内置播放器已开始播放'
+2026-11-09 20:25:07 | INFO     | chronoglass.playback_service | BUILTIN TRACK index=2/2 path='D:\\Users\\Administrator\\Documents\\DeepSeek Workspace\\ChronoGlass\\acceptance\\P0-B测试视频.mp4' kind=video
+2026-11-09 20:25:11 | INFO     | chronoglass.playback_service | PLAYBACK NOTIFY [success] 播放完成 | P1 实机内置播放 · 2 个文件
+播放结束
+2026-11-09 20:25:11 | INFO     | chronoglass.ui.main_window | NOTIFY [success] 播放完成 | P1 实机内置播放 · 2 个文件
+播放结束
+2026-11-09 20:25:11 | INFO     | chronoglass.core.notifications | NOTIFY [success] 播放完成 | P1 实机内置播放 · 2 个文件
+播放结束
+2026-11-09 20:25:11 | INFO     | chronoglass.playback_service | PLAYBACK FINISH task=71dd0e4e0a name='P1 实机内置播放' completed=True message='播放结束'
+2026-11-09 20:25:11 | INFO     | chronoglass.ui.main_window | Playback finished: id=71dd0e4e0a completed=True

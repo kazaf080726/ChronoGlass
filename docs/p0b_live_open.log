@@ -1,0 +1,26 @@
+ChronoGlass P0-B live default-program launch
+timestamp: 2026-11-09T18:57:26
+test_file: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_live_mfua27h3\ChronoGlass P0-B open test.cmd
+marker_path: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_live_mfua27h3\opened-marker.txt
+marker_created: True
+scheduler_opened_log: True
+scheduler_missing_file_log: True
+app_process_alive_after_trigger: True
+
+--- app log tail ---
+2026-11-09 18:57:18 | INFO     | chronoglass.main | Starting ChronoGlass 0.1.0
+2026-11-09 18:57:18 | INFO     | chronoglass.main | Platform: 26H2 · Build 26300.9711; 26H2=True composition=True transparency=True
+2026-11-09 18:57:18 | INFO     | chronoglass.main | Log file: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_live_mfua27h3\logs\chronoglass.log; autostart_mode=False
+2026-11-09 18:57:18 | INFO     | chronoglass.core.single_instance | Single-instance server listening on ChronoGlass.SingleInstance.Administrator
+2026-11-09 18:57:19 | INFO     | chronoglass.core.scheduler | Scheduler started
+2026-11-09 18:57:19 | INFO     | chronoglass.ui.main_window | Runtime ready: tasks=2 paused=False autostart=False delay=0s tray=True
+2026-11-09 18:57:19 | INFO     | chronoglass.main | Main window shown
+2026-11-09 18:57:25 | INFO     | chronoglass.core.launcher | Opened with default association: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_live_mfua27h3\ChronoGlass P0-B open test.cmd
+2026-11-09 18:57:25 | INFO     | chronoglass.core.scheduler | TASK id=dd1b64f01a name='P0-B 默认程序实机打开' scheduled=2026-11-09T18:57:25 trigger=2026-11-09T18:57:25 actual=2026-11-09T18:57:25 result=opened error='已交给 Windows 默认关联程序'
+2026-11-09 18:57:25 | INFO     | chronoglass.core.scheduler | TASK id=e3f7d68ce3 name='P0-B 触发前文件缺失' scheduled=2026-11-09T18:57:25 trigger=2026-11-09T18:57:25 actual=2026-11-09T18:57:25 result=missing_file error='文件不存在'
+2026-11-09 18:57:25 | INFO     | chronoglass.ui.main_window | Scheduler notification: 文件缺失，未能打开 | P0-B 触发前文件缺失
+C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_live_mfua27h3\不存在的验收媒体.mp4
+文件不存在
+2026-11-09 18:57:25 | INFO     | chronoglass.core.notifications | NOTIFY [danger] 文件缺失，未能打开 | P0-B 触发前文件缺失
+C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_live_mfua27h3\不存在的验收媒体.mp4
+文件不存在

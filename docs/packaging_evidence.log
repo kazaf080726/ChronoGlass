@@ -1,0 +1,33 @@
+ChronoGlass packaging evidence
+exe=D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe
+sha256=81bda6927d277908397be0182ef9e58f9d5944f9bd201afaefcdb02dc2e50a81
+size_bytes=19409408
+folder_bytes=142332662
+file_count=104
+
+--- autostart details ---
+{
+  "registry_command": "\"D:\\Users\\Administrator\\Desktop\\ChronoGlass-0.3.0-win64\\ChronoGlass.exe\" --autostart",
+  "registry_ok": true,
+  "shortcut_path": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\ChronoGlass.lnk",
+  "shortcut_exists": true,
+  "shortcut_target": "D:\\Users\\Administrator\\Desktop\\ChronoGlass-0.3.0-win64\\ChronoGlass.exe",
+  "shortcut_arguments": "--autostart",
+  "ok": true,
+  "expected": "\"D:\\Users\\Administrator\\Documents\\DeepSeek Workspace\\ChronoGlass\\.venv\\Scripts\\pythonw.exe\" \"D:\\Users\\Administrator\\Documents\\DeepSeek Workspace\\ChronoGlass\\main.py\" --autostart"
+}
+
+--- hidden startup log ---
+2026-11-09 21:26:11 | INFO     | chronoglass.core.autostart | Autostart enable: registry=True shortcut=True command="D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\python.exe" "D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\main.py" --autostart
+2026-11-09 21:34:31 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='D:\\Users\\Administrator\\Desktop\\ChronoGlass-0.3.0-win64\\ChronoGlass.exe' sys.executable='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\python.exe' main_file='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\main.py' -> D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe
+2026-11-09 21:34:31 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='D:\\Users\\Administrator\\Desktop\\ChronoGlass-0.3.0-win64\\ChronoGlass.exe' sys.executable='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\python.exe' main_file='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\main.py' -> D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe
+2026-11-09 21:34:32 | INFO     | chronoglass.core.autostart | Autostart enable: registry=True shortcut=True command="D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe" --autostart
+2026-11-09 21:34:52 | INFO     | chronoglass.main | Log file: D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\logs\chronoglass.log; autostart_mode=True
+2026-11-09 21:34:53 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='D:\\Users\\Administrator\\Desktop\\ChronoGlass-0.3.0-win64\\ChronoGlass.exe' sys.executable='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\python.exe' main_file='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\main.py' -> D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe
+2026-11-09 21:34:53 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='D:\\Users\\Administrator\\Desktop\\ChronoGlass-0.3.0-win64\\ChronoGlass.exe' sys.executable='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\python.exe' main_file='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\main.py' -> D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe
+2026-11-09 21:34:54 | INFO     | chronoglass.core.autostart | Autostart enable: registry=True shortcut=True command="D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe" --autostart
+2026-11-09 21:34:54 | INFO     | chronoglass.core.scheduler | Scheduler delayed for 20 seconds (autostart)
+2026-11-09 21:34:54 | INFO     | chronoglass.main | Autostart: staying hidden in the system tray
+2026-11-09 21:34:59 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='D:\\Users\\Administrator\\Desktop\\ChronoGlass-0.3.0-win64\\ChronoGlass.exe' sys.executable='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\python.exe' main_file='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\main.py' -> D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe
+2026-11-09 21:34:59 | INFO     | chronoglass.core.autostart | Packaged executable resolved: argv0='D:\\Users\\Administrator\\Desktop\\ChronoGlass-0.3.0-win64\\ChronoGlass.exe' sys.executable='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\python.exe' main_file='D:\\Users\\ADMINI~1\\Desktop\\CHRONO~1.0-W\\main.py' -> D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe
+2026-11-09 21:34:59 | INFO     | chronoglass.core.autostart | Autostart enable: registry=True shortcut=True command="D:\Users\Administrator\Desktop\ChronoGlass-0.3.0-win64\ChronoGlass.exe" --autostart

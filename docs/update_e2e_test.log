@@ -1,0 +1,23 @@
+ChronoGlass update e2e
+result: 20 passed, 0 failed
+
+[PASS] success 更新器结果存在
+[PASS] success 更新结果 success
+[PASS] success 更新后有进程
+[PASS] success 更新后有窗口
+[PASS] success 已到 0.4.1
+[PASS] success startup marker
+[PASS] success data 保留
+[PASS] success logs 保留
+[PASS] success 配置保留更新源
+[PASS] success 备份存在
+[PASS] rollback 更新器结果存在
+[PASS] rollback 回滚结果 failed
+[PASS] rollback 更新后有进程
+[PASS] rollback 更新后有窗口
+[PASS] rollback 回滚到 0.4.0
+[PASS] rollback 回滚 exe 恢复
+[PASS] rollback data 保留
+[PASS] rollback logs 保留
+[PASS] rollback 配置保留更新源
+[PASS] rollback 备份存在

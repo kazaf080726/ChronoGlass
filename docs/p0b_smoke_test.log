@@ -1,0 +1,34 @@
+ChronoGlass P0-B integration smoke test
+timestamp: 2026-11-09T23:03:47
+temp: C:\Users\ADMINI~1\AppData\Local\Temp\chronoglass_p0b_09bngecz
+result: 29 passed, 0 failed
+
+[PASS] 主窗口启动
+[PASS] 托盘初始化
+[PASS] 调度器已启动
+[PASS] 托盘菜单下一次触发
+[PASS] 编辑器打开
+[PASS] 保存预检拦截缺失文件
+[PASS] 保存预检弹窗未关闭
+[PASS] 保存预检回调触发
+[PASS] 保存预检提示存在
+[PASS] 编辑器测试打开立即执行
+[PASS] 任务保存到内存
+[PASS] 任务保存到配置
+[PASS] 调度器实际触发文件
+[PASS] 触发后写入 state.json
+[PASS] 日志记录计划/实际/结果
+[PASS] 测试打开立即执行
+[PASS] 编辑任务持久化
+[PASS] 全部暂停已持久化
+[PASS] 托盘暂停文字同步
+[PASS] 恢复调度已持久化
+[PASS] 托盘恢复文字同步
+[PASS] 自动备份最多 3 版
+[PASS] UI 导出配置文件
+[PASS] 清空后配置无任务
+[PASS] UI 导入配置恢复任务
+[PASS] 导入后配置持久化
+[PASS] 关闭窗口隐藏到托盘
+[PASS] 重启后任务仍存在
+[PASS] 删除任务持久化
